@@ -607,57 +607,6 @@ function App() {
         <p className="tagline">
           <em>Front-End Web Application Development</em>
         </p>
-
-        <div
-          id="validators"
-          style={{
-            display: "block",
-            visibility: "visible",
-            opacity: 1,
-            backgroundColor: "#ffffff",
-            color: "#000000",
-            border: "3px solid #000000",
-            padding: "20px",
-            margin: "20px auto",
-            textAlign: "center",
-            width: "90%",
-            boxSizing: "border-box",
-          }}
-        >
-          <h2>HTML and CSS Validators</h2>
-
-          <p>
-            <a
-              href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                color: "#0000ee",
-                display: "inline-block",
-                fontWeight: "bold",
-                textDecoration: "underline",
-              }}
-            >
-              HTML Validator
-            </a>
-          </p>
-
-          <p>
-            <a
-              href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F&profile=css3"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                color: "#0000ee",
-                display: "inline-block",
-                fontWeight: "bold",
-                textDecoration: "underline",
-              }}
-            >
-              CSS Validator
-            </a>
-          </p>
-        </div>
       </footer>
     </div>
   );
