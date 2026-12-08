@@ -608,10 +608,11 @@ function App() {
           <em>Front-End Web Application Development</em>
         </p>
 
-        {/* HTML, CSS, and Accessibility Validators */}
+        {/* HTML, CSS, and WAVE Validators */}
         <p className="validation">
           <a
-            href="https://validator.w3.org/nu/?doc=https://webpages.charlotte.edu/dbachu/itis3135/"
+            data-validator="html"
+            href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -620,7 +621,8 @@ function App() {
           {" | "}
 
           <a
-            href="https://jigsaw.w3.org/css-validator/validator?uri=https://webpages.charlotte.edu/dbachu/itis3135/&profile=css3"
+            data-validator="css"
+            href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F&profile=css3"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -629,11 +631,12 @@ function App() {
           {" | "}
 
           <a
+            data-validator="wave"
             href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Accessibility Check
+            WAVE Accessibility Validation
           </a>
         </p>
       </footer>
