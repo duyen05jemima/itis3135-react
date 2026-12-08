@@ -608,24 +608,30 @@ function App() {
           <em>Front-End Web Application Development</em>
         </p>
 
+        {/* HTML, CSS, and Accessibility Validators */}
         <p className="validation">
           <a
-            data-validator="html"
-            href="https://validator.w3.org/nu/"
+            href="https://validator.w3.org/nu/?doc=https://webpages.charlotte.edu/dbachu/itis3135/"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             HTML Validation
           </a>
           {" | "}
+
           <a
-            data-validator="css"
-            href="https://jigsaw.w3.org/css-validator/"
+            href="https://jigsaw.w3.org/css-validator/validator?uri=https://webpages.charlotte.edu/dbachu/itis3135/&profile=css3"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             CSS Validation
           </a>
           {" | "}
+
           <a
-            data-validator="wave"
-            href="https://wave.webaim.org/"
+            href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Accessibility Check
           </a>
