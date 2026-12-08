@@ -45,7 +45,7 @@ function App() {
 
               <figure>
                 <img
-                  src="/images/bunny.png"
+                  src={`${import.meta.env.BASE_URL}images/bunny.png`}
                   alt="White bunny mascot with bows on its ears"
                   width="200"
                   height="200"
@@ -172,7 +172,7 @@ function App() {
 
               <figure>
                 <img
-                  src="/images/bunny.png"
+                  src={`${import.meta.env.BASE_URL}images/bunny.png`}
                   alt="White bunny mascot with bows on its ears"
                   width="160"
                   height="160"
@@ -321,7 +321,7 @@ function App() {
             <section>
               <figure>
                 <img
-                  src="/images/bunny.png"
+                  src={`${import.meta.env.BASE_URL}images/bunny.png`}
                   alt="White bunny mascot with bows on its ears"
                   width="150"
                   height="150"
@@ -385,7 +385,7 @@ function App() {
 
             <figure>
               <img
-                src="/images/me.png"
+                src={`${import.meta.env.BASE_URL}images/me.png`}
                 alt="Photo of Duyen Bachu"
                 width="250"
                 height="250"
@@ -395,7 +395,7 @@ function App() {
 
             <figure>
               <img
-                src="/images/bunny.png"
+                src={`${import.meta.env.BASE_URL}images/bunny.png`}
                 alt="White bunny mascot with bows on its ears"
                 width="160"
                 height="160"
@@ -571,7 +571,7 @@ function App() {
         <p>
           Page designed by{" "}
           <a href="https://webpages.charlotte.edu/dbachu/duyenjemimadesigns.com/">
-          Duyen Jemima Bachu Designs
+            Duyen Jemima Bachu Designs
           </a>
           {" "}
           ©2026
