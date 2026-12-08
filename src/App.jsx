@@ -607,6 +607,20 @@ function App() {
         <p className="tagline">
           <em>Front-End Web Application Development</em>
         </p>
+
+        <p className="validation">
+          <a data-validator="html" href="https://validator.w3.org/nu/">
+            HTML Validation
+          </a>
+          {" | "}
+          <a data-validator="css" href="https://jigsaw.w3.org/css-validator/">
+            CSS Validation
+          </a>
+          {" | "}
+          <a data-validator="wave" href="https://wave.webaim.org/">
+            Accessibility Check
+          </a>
+        </p>
       </footer>
     </div>
   );
