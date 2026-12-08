@@ -112,10 +112,13 @@ function App() {
 
               <ul>
                 <li>
-                  <a href="#" onClick={(e) => {
-                    e.preventDefault();
-                    navigateTo("Introduction");
-                  }}>
+                  <a
+                    href="#"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo("Introduction");
+                    }}
+                  >
                     Introduction
                   </a>
                 </li>
@@ -130,10 +133,13 @@ function App() {
                   </a>
                 </li>
                 <li>
-                  <a href="#" onClick={(e) => {
-                    e.preventDefault();
-                    navigateTo("About");
-                  }}>
+                  <a
+                    href="#"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo("About");
+                    }}
+                  >
                     About
                   </a>
                 </li>
@@ -148,10 +154,13 @@ function App() {
                   </a>
                 </li>
                 <li>
-                  <a href="#" onClick={(e) => {
-                    e.preventDefault();
-                    navigateTo("Contract");
-                  }}>
+                  <a
+                    href="#"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo("Contract");
+                    }}
+                  >
                     Course Contract
                   </a>
                 </li>
@@ -240,10 +249,13 @@ function App() {
                         ITIS 3135 - Front-End Web App Development:
                       </strong>
                       To get more experience with web development. (
-                      <a href="#" onClick={(e) => {
-                        e.preventDefault();
-                        navigateTo("Contract");
-                      }}>
+                      <a
+                        href="#"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          navigateTo("Contract");
+                        }}
+                      >
                         Course Contract
                       </a>)
                     </li>
@@ -301,10 +313,13 @@ function App() {
             <section aria-label="Additional website links">
               <p>
                 Explore my{" "}
-                <a href="#" onClick={(e) => {
-                  e.preventDefault();
-                  navigateTo("Home");
-                }}>
+                <a
+                  href="#"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo("Home");
+                  }}
+                >
                   course projects
                 </a>{" "}
                 or visit my <a href="../">personal homepage</a>.
@@ -334,10 +349,13 @@ function App() {
               <div className="contract-content">
                 <p>
                   I,{" "}
-                  <a href="#" onClick={(e) => {
-                    e.preventDefault();
-                    navigateTo("Introduction");
-                  }}>
+                  <a
+                    href="#"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo("Introduction");
+                    }}
+                  >
                     Duyen Jemima Bachu
                   </a>
                   , agree to abide by the terms of the course contract in my
@@ -492,7 +510,11 @@ function App() {
         );
 
       default:
-        return <section><h2>Welcome</h2></section>;
+        return (
+          <section>
+            <h2>Welcome</h2>
+          </section>
+        );
     }
   }
 
@@ -572,8 +594,7 @@ function App() {
           Page designed by{" "}
           <a href="https://webpages.charlotte.edu/dbachu/duyenjemimadesigns.com/">
             Duyen Jemima Bachu Designs
-          </a>
-          {" "}
+          </a>{" "}
           ©2026
         </p>
 
