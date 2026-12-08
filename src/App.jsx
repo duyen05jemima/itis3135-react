@@ -608,37 +608,52 @@ function App() {
           <em>Front-End Web Application Development</em>
         </p>
 
-        {/* HTML, CSS, and WAVE Validators */}
-        <p className="validation">
-          <a
-            data-validator="html"
-            href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            HTML Validation
-          </a>
-          {" | "}
+        <div
+          className="validation"
+          style={{
+            display: "block",
+            marginTop: "20px",
+            padding: "15px",
+            textAlign: "center",
+            border: "2px solid currentColor",
+            borderRadius: "8px",
+          }}
+        >
+          <h3>Website Validators</h3>
 
-          <a
-            data-validator="css"
-            href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F&profile=css3"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            CSS Validation
-          </a>
-          {" | "}
+          <p>
+            <a
+              href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: "underline", fontWeight: "bold" }}
+            >
+              HTML Validator
+            </a>
+          </p>
 
-          <a
-            data-validator="wave"
-            href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            WAVE Accessibility Validation
-          </a>
-        </p>
+          <p>
+            <a
+              href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F&profile=css3"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: "underline", fontWeight: "bold" }}
+            >
+              CSS Validator
+            </a>
+          </p>
+
+          <p>
+            <a
+              href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: "underline", fontWeight: "bold" }}
+            >
+              WAVE Accessibility Validator
+            </a>
+          </p>
+        </div>
       </footer>
     </div>
   );
