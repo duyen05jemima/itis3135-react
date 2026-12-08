@@ -573,93 +573,70 @@ function App() {
         {renderPage()}
       </main>
 
-      
-<footer className="site-footer">
-  <nav aria-label="External profiles">
-    <a href="https://webpages.charlotte.edu/dbachu/">CLT Web</a>
-    {" | "}
-    <a href="https://duyen05jemima.github.io/">GitHub.io</a>
-    {" | "}
-    <a href="https://github.com/duyen05jemima">GitHub</a>
-    {" | "}
-    <a href="https://www.freecodecamp.org/dbachu">freeCodeCamp</a>
-    {" | "}
-    <a href="https://www.codecademy.com/profiles/dbachu">Codecademy</a>
-    {" | "}
-    <a href="https://www.linkedin.com/in/duyen-bachu-9570a33b0/">
-      LinkedIn
-    </a>
-  </nav>
+      <footer className="site-footer">
+        <nav aria-label="External profiles">
+          <a href="https://webpages.charlotte.edu/dbachu/">CLT Web</a>
+          {" | "}
+          <a href="https://duyen05jemima.github.io/">GitHub.io</a>
+          {" | "}
+          <a href="https://github.com/duyen05jemima">GitHub</a>
+          {" | "}
+          <a href="https://www.freecodecamp.org/dbachu">freeCodeCamp</a>
+          {" | "}
+          <a href="https://www.codecademy.com/profiles/dbachu">Codecademy</a>
+          {" | "}
+          <a href="https://www.linkedin.com/in/duyen-bachu-9570a33b0/">
+            LinkedIn
+          </a>
+        </nav>
 
-  <p>
-    Page designed by{" "}
-    <a href="https://webpages.charlotte.edu/dbachu/duyenjemimadesigns.com/">
-      Duyen Jemima Bachu Designs
-    </a>{" "}
-    ©2026
-  </p>
+        <p>
+          Page designed by{" "}
+          <a href="https://webpages.charlotte.edu/dbachu/duyenjemimadesigns.com/">
+            Duyen Jemima Bachu Designs
+          </a>{" "}
+          ©2026
+        </p>
 
-  <p>
-    Certified in: No formal certifications earned yet.
-    Completed Responsive Web Design practice projects through
-    freeCodeCamp.
-  </p>
+        <p>
+          Certified in: No formal certifications earned yet.
+          Completed Responsive Web Design practice projects through
+          freeCodeCamp.
+        </p>
 
-  <p className="tagline">
-    <em>Front-End Web Application Development</em>
-  </p>
+        <p className="tagline">
+          <em>Front-End Web Application Development</em>
+        </p>
 
-  <section
-    id="validators"
-    style={{
-      display: "block",
-      visibility: "visible",
-      opacity: 1,
-      color: "#ffffff",
-      backgroundColor: "#333333",
-      padding: "20px",
-      margin: "20px auto",
-      textAlign: "center",
-      width: "90%",
-    }}
-  >
-    <h2>HTML and CSS Validators</h2>
+        {/* HTML, CSS, and Accessibility Validators */}
+        <p className="validation">
+          <a
+            href="https://validator.w3.org/nu/?doc=https://webpages.charlotte.edu/dbachu/itis3135/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            HTML Validation
+          </a>
+          {" | "}
 
-    <p>
-      <a
-        href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F"
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{ color: "#ffffff", textDecoration: "underline" }}
-      >
-        HTML Validator
-      </a>
-    </p>
+          <a
+            href="https://jigsaw.w3.org/css-validator/validator?uri=https://webpages.charlotte.edu/dbachu/itis3135/&profile=css3"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CSS Validation
+          </a>
+          {" | "}
 
-    <p>
-      <a
-        href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fdbachu%2Fitis3135%2F&profile=css3"
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{ color: "#ffffff", textDecoration: "underline" }}
-      >
-        CSS Validator
-      </a>
-    </p>
-
-    <p>
-      <a
-        href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{ color: "#ffffff", textDecoration: "underline" }}
-      >
-        WAVE Accessibility Validator
-      </a>
-    </p>
-  </section>
-</footer>
-
+          <a
+            href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/dbachu/itis3135/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Accessibility Check
+          </a>
+        </p>
+      </footer>
     </div>
   );
 }
